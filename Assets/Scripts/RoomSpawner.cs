@@ -30,26 +30,34 @@ public class RoomSpawner : MonoBehaviour
             if (openingDirection == 1)
             {
                 rand = Random.Range(0, templates.bottomRooms.Length);
-                Instantiate(templates.bottomRooms[rand], transform.position, templates.bottomRooms[rand].transform.rotation);
+
+                GameObject room = Instantiate(templates.bottomRooms[rand], transform.position, templates.bottomRooms[rand].transform.rotation);
+                room.GetComponent<RoomFurnitureSpawner>()?.SpawnFurniture();
             }
             else if (openingDirection == 2)
             {
                 rand = Random.Range(0, templates.topRooms.Length);
-                Instantiate(templates.topRooms[rand], transform.position, templates.topRooms[rand].transform.rotation);
+
+                GameObject room = Instantiate(templates.topRooms[rand], transform.position, templates.topRooms[rand].transform.rotation);
+                room.GetComponent<RoomFurnitureSpawner>()?.SpawnFurniture();
             }
             else if (openingDirection == 3)
             {
                 rand = Random.Range(0, templates.leftRooms.Length);
-                Instantiate(templates.leftRooms[rand], transform.position, templates.leftRooms[rand].transform.rotation);
+
+                GameObject room = Instantiate(templates.leftRooms[rand], transform.position, templates.leftRooms[rand].transform.rotation);
+                room.GetComponent<RoomFurnitureSpawner>()?.SpawnFurniture();
             }
             else if (openingDirection == 4)
             {
                 rand = Random.Range(0, templates.rightRooms.Length);
-                Instantiate(templates.rightRooms[rand], transform.position, templates.rightRooms[rand].transform.rotation);
-            }
-        }
-        spawned = true;
 
+                GameObject room = Instantiate(templates.rightRooms[rand], transform.position, templates.rightRooms[rand].transform.rotation);
+                room.GetComponent<RoomFurnitureSpawner>()?.SpawnFurniture();
+            }
+
+            spawned = true;
+        }
     }
 
     void OnTriggerEnter2D(Collider2D other)
