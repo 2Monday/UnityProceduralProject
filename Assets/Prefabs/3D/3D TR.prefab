@@ -576,7 +576,7 @@ Transform:
   m_GameObject: {fileID: 2770531643005465789}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.38, y: 0, z: 2.36}
+  m_LocalPosition: {x: 2.23, y: 0, z: 2.36}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -685,7 +685,7 @@ MonoBehaviour:
   - prefab: {fileID: 100000, guid: ca7ff24101826a141b95bc27f8d49174, type: 3}
     spawnChance: 0.559
   - prefab: {fileID: 100000, guid: 455e91ef9a68edd4ca1a9bba2ffccad8, type: 3}
-    spawnChance: 0.908
+    spawnChance: 1
   - prefab: {fileID: 100006, guid: 174108d41170dfe4b99e461fa4207ec1, type: 3}
     spawnChance: 0.415
 --- !u!1 &3944932780630101806
@@ -1228,7 +1228,7 @@ Transform:
   m_GameObject: {fileID: 8280128916957640588}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.38, y: 0, z: 6.48}
+  m_LocalPosition: {x: 2.05, y: 0, z: 6.37}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

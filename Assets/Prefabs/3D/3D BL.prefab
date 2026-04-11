@@ -119,7 +119,7 @@ Transform:
   m_GameObject: {fileID: 110493398760239277}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7232468, z: -0, w: 0.6905897}
-  m_LocalPosition: {x: 1.04, y: 0, z: 8.18}
+  m_LocalPosition: {x: 1.85, y: 0, z: 7.57}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -561,7 +561,7 @@ Transform:
   m_GameObject: {fileID: 2807812246588481426}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.72583747, z: -0, w: 0.6878663}
-  m_LocalPosition: {x: 1.77, y: 0, z: 1.03}
+  m_LocalPosition: {x: 2.45, y: 0, z: 1.78}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -944,11 +944,11 @@ MonoBehaviour:
   - {fileID: 7294851725360099447}
   furnitureOptions:
   - prefab: {fileID: 100000, guid: 99eb208358f64d247b2294b674f35fd7, type: 3}
-    spawnChance: 0.933
+    spawnChance: 1
   - prefab: {fileID: 100006, guid: eb9a0a0315e3a16499b4caa557a46bfb, type: 3}
     spawnChance: 0.349
   - prefab: {fileID: 100000, guid: fb9146713e012044a9861dc471edd4ee, type: 3}
-    spawnChance: 0.913
+    spawnChance: 1
   - prefab: {fileID: 100000, guid: 36f258ea05b6e8644ae91a5b98eba017, type: 3}
     spawnChance: 0.59999996
 --- !u!1 &7124297466631224625
@@ -1224,7 +1224,7 @@ Transform:
   m_GameObject: {fileID: 9096505954890612764}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.72583747, z: -0, w: 0.6878663}
-  m_LocalPosition: {x: 7.98, y: 0, z: 1.21}
+  m_LocalPosition: {x: 7.6, y: 0, z: 2.38}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
